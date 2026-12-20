@@ -1,17 +1,17 @@
 /* 运势 · 今日黄历：撕页日历、朱红版框、Didone 大号日期。 */
 :root {
-  --bg: #f1e5cb;
-  --surface: #f6ecd6;
-  --surface-2: #efe2c4;
-  --ink: #1a1613;
-  --muted: #5e5243;
-  --line: rgba(26, 22, 19, 0.16);
-  --line-strong: rgba(26, 22, 19, 0.4);
-  --accent: #b3261e;
-  --accent-hover: #9c1f18;
-  --accent-ink: #f6ecd6;
-  --accent-2: #b3261e;
-  --focus: #1a1613;
+  --bg: #f4efe4;
+  --surface: #fbf7ef;
+  --surface-2: #efe9dc;
+  --ink: #2c2416;
+  --muted: #5b5140;
+  --line: #d9cbb2;
+  --line-strong: #b8956a;
+  --accent: #8c2f2f;
+  --accent-hover: #6f2424;
+  --accent-ink: #fbf7ef;
+  --accent-2: #8a6a3b;
+  --focus: #8c2f2f;
 }
 [data-element="木"] {
   --swatch-a: #3f7d5c;

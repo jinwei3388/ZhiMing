@@ -501,7 +501,7 @@ function injectChrome() {
   drawer.tabIndex = -1;
   drawer.setAttribute("aria-labelledby", "history-title");
   const head = node("div", "drawer-head");
-  const title = node("h2", "", "问道足迹");
+  const title = node("h2", "", "咨询足迹");
   title.id = "history-title";
   const close = button("关闭", "btn btn-text");
   close.addEventListener("click", closeDrawer);
@@ -1001,7 +1001,7 @@ async function copyReading() {
   const output = currentReading.output;
   const sections = output.sections || [];
   const text = [
-    "知命 · 此间解读",
+    "同德堂 · 此间解读",
     output.summary,
     ...sections.map((item, index) => `${index + 1}. ${item.title}\n${item.body}`),
     ...(sections.length ? [] : output.evidence.map((item) => item.reading)),
@@ -1239,7 +1239,7 @@ function applyState(next, first = false, background = false, fresh = false) {
     status.textContent = next.provider === "demo" ? "离线演示" : "真实模型";
   }
   $$("[data-live]").forEach((live) => {
-    live.textContent = next.provider === "demo" ? "离线演示" : "知命在线";
+    live.textContent = next.provider === "demo" ? "离线演示" : "同德堂在线";
     live.classList.toggle("demo", next.provider === "demo");
   });
   renderTranscript();
@@ -1348,7 +1348,7 @@ async function forgetRecords() {
   if (busy || !state) return;
   const epoch = state.session_epoch;
   const confirmed = await askConfirm({
-    title: "清除这段问道足迹？",
+    title: "清除这段咨询足迹？",
     text: state.account
       ? "将删除此账号的生辰档案、全部解读记录、对话与运行日志；账号本身保留。此操作无法撤回。"
       : "将删除当前浏览器会话的生辰资料、解读记录与对话。此操作无法撤回。",
@@ -3158,7 +3158,7 @@ const SPREAD_HINTS = {
   idle: "选择牌阵，写下一个具体的问题，再点「洗牌抽牌」。",
   picking: "",
   waiting: "牌已选定，正在静候牌意……",
-  open: "这一轮还没抽出牌。请在对话窗回复知命，所选的牌会沿用；想换牌请点「重新起问」。",
+  open: "这一轮还没抽出牌。请在对话窗回复同德堂，所选的牌会沿用；想换牌请点「重新起问」。",
   reveal: "轻触牌面逐张翻开，或点「全部翻开」。",
   done: "追问请在对话窗；想换一组牌，请点「重新起问」。",
 };
@@ -3194,7 +3194,7 @@ function updateTarot() {
   $("#reading-content").toggleAttribute("aria-hidden", unturned);
   $("#message").placeholder =
     tarotPhase === "open"
-      ? "在这里回复知命，所选的牌会沿用"
+      ? "在这里回复同德堂，所选的牌会沿用"
       : drawnCards().length
         ? "就这组牌继续追问，比如：这张牌在提醒我什么？"
         : "抽牌之后，可在这里就这组牌追问";
@@ -3317,7 +3317,7 @@ function openRound() {
   tarotPhase = "open";
   renderSpread(null);
   if (state?.messages?.at(-1)?.status === "ask_user")
-    toast("知命想先确认一些信息，请在对话窗回复；所选的牌会沿用。");
+    toast("同德堂想先确认一些信息，请在对话窗回复；所选的牌会沿用。");
 }
 
 // After a reload the round lives only on the server: take its question, spread and positions

@@ -1,18 +1,18 @@
 /* 解梦 · 庄周梦蝶：雾灰蓝的夜色、月光、线描蝴蝶与信笺。 */
 :root {
-  --bg: #dce2e7;
-  --surface: #f3f2ec;
-  --surface-2: #eceef0;
-  --ink: #1d2838;
-  --muted: #4f5a6b;
-  --line: rgba(29, 40, 56, 0.14);
-  --line-strong: rgba(29, 40, 56, 0.35);
-  --accent: #1d2838;
-  --accent-hover: #2c3a52;
-  --accent-ink: #f5f2e9;
-  --accent-2: #44557a;
-  --moon: #f5f2e9;
-  --focus: #44557a;
+  --bg: #f4efe4;
+  --surface: #fbf7ef;
+  --surface-2: #efe9dc;
+  --ink: #2c2416;
+  --muted: #5b5140;
+  --line: #d9cbb2;
+  --line-strong: #b8956a;
+  --accent: #8c2f2f;
+  --accent-hover: #6f2424;
+  --accent-ink: #fbf7ef;
+  --accent-2: #8a6a3b;
+  --moon: #fbf7ef;
+  --focus: #8c2f2f;
 }
 
 body {

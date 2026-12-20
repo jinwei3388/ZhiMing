@@ -8,26 +8,26 @@
     "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
   --font-latin: "Palatino Linotype", "Georgia", "Baskerville Old Face", serif;
 
-  --bg: #f6f3ec;
-  --bg-warm: #fbf9f5;
-  --surface: #ffffff;
-  --surface-2: #f0ede5;
-  --ink: #161614;
-  --ink-2: #3d3c38;
-  --muted: #6e6b63;
-  --faint: #9e9a90;
-  --line: rgba(22, 22, 20, 0.09);
-  --line-mid: rgba(22, 22, 20, 0.16);
-  --line-strong: rgba(22, 22, 20, 0.28);
-  --bronze: #9b7a43;
-  --bronze-soft: rgba(155, 122, 67, 0.14);
-  --indigo: #25324c;
-  --vermilion: #a83228;
-  --accent: #161614;
-  --accent-hover: #2b2a27;
-  --accent-ink: #fbf9f4;
-  --accent-2: #9b7a43;
-  --focus: #161614;
+  --bg: #f4efe4;
+  --bg-warm: #fbf7ef;
+  --surface: #fbf7ef;
+  --surface-2: #efe9dc;
+  --ink: #2c2416;
+  --ink-2: #5b5140;
+  --muted: #5b5140;
+  --faint: #8a7f6b;
+  --line: #d9cbb2;
+  --line-mid: #d9cbb2;
+  --line-strong: #b8956a;
+  --bronze: #b8956a;
+  --bronze-soft: rgba(184, 149, 106, 0.14);
+  --indigo: #2c2416;
+  --vermilion: #8c2f2f;
+  --accent: #8c2f2f;
+  --accent-hover: #6f2424;
+  --accent-ink: #fbf7ef;
+  --accent-2: #8a6a3b;
+  --focus: #8c2f2f;
   --body: var(--font-sans);
   --display: var(--font-serif);
 }
@@ -41,7 +41,7 @@ body[data-page="login"] {
   min-height: 100vh;
   background: var(--bg);
   color: var(--ink);
-  font-family: var(--font-sans);
+  font-family: var(--font-serif);
   font-size: 15px;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
@@ -70,12 +70,7 @@ body[data-page="login"] :focus-visible {
 /* ---------- 左侧：素石星盘展厅 ---------- */
 .atelier {
   position: relative;
-  background: radial-gradient(
-    ellipse 68% 64% at 54% 48%,
-    var(--bg-warm) 0%,
-    var(--bg) 68%,
-    #ede8dc 100%
-  );
+  background: var(--bg);
   padding: 36px 56px 30px;
   display: flex;
   flex-direction: column;

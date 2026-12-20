@@ -2,6 +2,10 @@
   <a href="README.md">English</a> | <strong>简体中文</strong>
 </p>
 
+# 同德堂 · 本地网页（基于开源项目知命 / ZhiMing）
+
+本分支把面向访客的网页品牌改成「同德堂」，落款「金炜 · 经纬国学」。排盘、访客模式和离线演示仍沿用原项目能力。原项目名称、许可证与 NOTICE 保留如下。
+
 # 知命 · 事实可核验的多 Agent 命理咨询
 
 [![deterministic-tests](https://github.com/stanGSA/ZhiMing/actions/workflows/ci.yml/badge.svg)](https://github.com/stanGSA/ZhiMing/actions/workflows/ci.yml)
