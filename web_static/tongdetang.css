@@ -1,0 +1,326 @@
+/* 同德堂品牌覆盖层：宣纸底、绛红、古铜线、宋体。后加载，统一各页气质。 */
+:root {
+  color-scheme: light;
+  --paper: #f4efe4;
+  --paper-card: #fbf7ef;
+  --crimson: #8c2f2f;
+  --crimson-deep: #6f2424;
+  --bronze: #b8956a;
+  --bronze-deep: #8a6a3b;
+  --line: #d9cbb2;
+  --line-soft: #e2d5c0;
+  --ink: #2c2416;
+  --ink-soft: #5b5140;
+  --ink-dim: #8a7f6b;
+
+  --bg: #f4efe4;
+  --bg-warm: #fbf7ef;
+  --surface: #fbf7ef;
+  --surface-2: #efe9dc;
+  --ink-2: #5b5140;
+  --muted: #5b5140;
+  --faint: #8a7f6b;
+  --line-mid: #d9cbb2;
+  --line-strong: #b8956a;
+  --accent: #8c2f2f;
+  --accent-hover: #6f2424;
+  --accent-ink: #fbf7ef;
+  --accent-2: #8a6a3b;
+  --bronze-soft: rgba(184, 149, 106, 0.14);
+  --vermilion: #8c2f2f;
+  --focus: #8c2f2f;
+  --danger: #8c2f2f;
+  --gold-light: #8c2f2f;
+  --seal: #8c2f2f;
+  --body: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+  --display: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+  --font-serif: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+  --font-sans: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+  --font-kai: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+}
+
+html,
+body {
+  background: #f4efe4 !important;
+  background-image: none !important;
+  color: #2c2416;
+  font-family: "Noto Serif CJK SC", "Source Han Serif SC", "Songti SC", "SimSun", serif;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: #8c2f2f;
+  z-index: 40;
+  pointer-events: none;
+}
+body::before {
+  top: 0;
+}
+body::after {
+  bottom: 0;
+}
+
+body {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+a {
+  color: #8a6a3b;
+}
+a:hover {
+  color: #8c2f2f;
+}
+
+.zm-header,
+.zm-footer,
+.gate,
+.panel,
+.atelier {
+  background: #f4efe4;
+}
+
+.zm-header {
+  border-bottom: 1px solid #b8956a;
+}
+.zm-footer {
+  border-top: 1px solid #b8956a;
+}
+
+.zm-mark,
+.mark {
+  width: 40px !important;
+  height: 40px !important;
+  border: 1.5px solid #8c2f2f !important;
+  border-radius: 0 !important;
+  background: rgba(140, 47, 47, 0.04) !important;
+  color: #8c2f2f !important;
+  box-shadow: none !important;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.04em;
+}
+
+.zm-wordmark,
+.brand-name b,
+.editorial h1 {
+  color: #8c2f2f !important;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+  letter-spacing: 0.28em;
+}
+
+.brand-name small,
+.motto,
+.ed-tag,
+.kicker,
+.hero-kicker {
+  color: #8a6a3b !important;
+}
+
+.zm-nav a[aria-current="page"] {
+  color: #8c2f2f !important;
+  border-bottom-color: #8c2f2f;
+}
+
+.btn-primary {
+  background: #8c2f2f !important;
+  border-color: #8c2f2f !important;
+  color: #fbf7ef !important;
+  box-shadow: none !important;
+  border-radius: 2px !important;
+}
+.btn-primary:not(:disabled):hover {
+  background: #6f2424 !important;
+  border-color: #6f2424 !important;
+}
+.btn-ghost,
+.btn-quiet,
+.btn-tag,
+.spread {
+  background: #fbf7ef !important;
+  border-color: #b8956a !important;
+  color: #2c2416 !important;
+  box-shadow: none !important;
+  border-radius: 2px !important;
+}
+
+.seal,
+.seal-fill,
+.hero .seal {
+  border: 1.5px solid #8c2f2f !important;
+  background: rgba(140, 47, 47, 0.04) !important;
+  color: #8c2f2f !important;
+  box-shadow: none !important;
+}
+
+h1,
+h2,
+.hero-title h1,
+.bazi-heading h1,
+.astro-heading h1 {
+  color: #2c2416;
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+}
+.hero-title em,
+.bazi-heading h1 span,
+.editorial h1 {
+  color: #8c2f2f;
+  font-style: normal;
+}
+
+.enroll,
+.today,
+.art,
+.reading,
+.doc-toc,
+.doc-body,
+.plaque,
+.birth-fold,
+.welcome,
+.card,
+.panel-inner {
+  background: #fbf7ef;
+  border-color: #d9cbb2;
+  box-shadow: none !important;
+}
+
+input,
+select,
+textarea {
+  background: #fbf7ef !important;
+  color: #2c2416 !important;
+  border-color: #d9cbb2 !important;
+}
+
+/* 入口页：请帖式宣纸，去掉径向渐变与深色印章 */
+body[data-page="login"] {
+  font-family: "Noto Serif CJK SC", "Songti SC", serif;
+}
+body[data-page="login"] .atelier {
+  background: #f4efe4 !important;
+}
+body[data-page="login"] .atelier-grid {
+  inset: 22px;
+  border: 1px solid #b8956a;
+  box-shadow: inset 0 0 0 5px #f4efe4, inset 0 0 0 6px #d9cbb2;
+}
+body[data-page="login"] .panel {
+  background: #fbf7ef;
+  border-left: 1px solid #d9cbb2;
+}
+body[data-page="login"] .mark {
+  background: rgba(140, 47, 47, 0.04) !important;
+  color: #8c2f2f !important;
+}
+body[data-page="login"] .gate-tab[aria-selected="true"] {
+  color: #8c2f2f;
+  border-color: #8c2f2f;
+}
+
+/* 八字：宣纸牌匾，日柱用绛红强调，不再用大面积漆底 */
+body[data-page="bazi"] .plaque {
+  background: #fbf7ef !important;
+  border-color: #b8956a !important;
+  box-shadow: inset 0 0 0 6px #fbf7ef, inset 0 0 0 7px #d9cbb2 !important;
+}
+body[data-page="bazi"] .plaque-day {
+  background: #fbf7ef !important;
+  border-color: #8c2f2f !important;
+  box-shadow: inset 0 0 0 6px #fbf7ef, inset 0 0 0 7px rgba(140, 47, 47, 0.35) !important;
+}
+body[data-page="bazi"] .plaque-band {
+  background: #8a6a3b !important;
+  color: #fbf7ef !important;
+}
+body[data-page="bazi"] .plaque-day .plaque-band {
+  background: #8c2f2f !important;
+  color: #fbf7ef !important;
+}
+body[data-page="bazi"] .plaque-stem,
+body[data-page="bazi"] .plaque-day .plaque-stem,
+body[data-page="bazi"] .plaque-day .plaque-god,
+body[data-page="bazi"] .btn-tag {
+  color: #2c2416 !important;
+}
+body[data-page="bazi"] .plaque-empty .plaque-char {
+  color: rgba(44, 36, 22, 0.28) !important;
+}
+body[data-page="bazi"] .pillars.is-revealing .plaque,
+body[data-page="bazi"] .pillars.is-revealing .plaque-stem,
+body[data-page="bazi"] .pillars.is-revealing .plaque-branch,
+body[data-page="bazi"] .pillars.is-revealing .plaque-day {
+  animation: none !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+/* 星盘：纸上线描，去掉星空底 */
+body[data-page="astro"] .nw-core {
+  fill: #fbf7ef !important;
+  stroke: #b8956a !important;
+}
+body[data-page="astro"] .nw-ring-o,
+body[data-page="astro"] .nw-ring,
+body[data-page="astro"] .nw-tick,
+body[data-page="astro"] .nw-sign-sep,
+body[data-page="astro"] .nw-cusp {
+  stroke: #b8956a !important;
+}
+body[data-page="astro"] .nw-sign,
+body[data-page="astro"] .nw-house,
+body[data-page="astro"] .nw-planet,
+body[data-page="astro"] .btn-ghost,
+body[data-page="astro"] .btn-tag {
+  fill: #2c2416 !important;
+  color: #2c2416 !important;
+}
+
+/* 姓名、塔罗、解梦：回到宣纸与墨色 */
+body[data-page="name"] .btn-tag,
+body[data-page="name"] .talent-link,
+body[data-page="name"] .sancai-rule,
+body[data-page="tarot"] .btn-tag,
+body[data-page="tarot"] .spread {
+  color: #2c2416 !important;
+}
+body[data-page="tarot"] .card-back {
+  background: #8c2f2f !important;
+  box-shadow:
+    inset 0 0 0 8px #8c2f2f,
+    inset 0 0 0 9px #b8956a,
+    inset 0 0 0 13px #8c2f2f,
+    inset 0 0 0 14px rgba(184, 149, 106, 0.55) !important;
+}
+body[data-page="dream"] .sky,
+body[data-page="dream"] .moon,
+body[data-page="dream"] .mist {
+  display: none !important;
+}
+
+.zm-orbit,
+.zm-crescent {
+  display: none !important;
+}
+.zm-brand .zm-mark-fallback {
+  display: grid;
+}
+
+.tdt-sign {
+  color: #8c2f2f;
+  letter-spacing: 0.12em;
+}
+.tdt-note {
+  color: #5b5140;
+}
+
+@media (max-width: 860px) {
+  body[data-page="login"] .panel {
+    border-left: 0;
+    border-top: 1px solid #d9cbb2;
+  }
+}

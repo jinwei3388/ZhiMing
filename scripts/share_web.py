@@ -144,7 +144,7 @@ def run(port: int):
             )
             state_file.write_text(json.dumps(state, indent=2), encoding="utf-8")
             invitation.write_text(
-                f"知命 · 朋友体验\n链接：{origin}\n用户名：friend\n口令：{password}\n\n"
+                f"同德堂 · 朋友体验\n链接：{origin}\n用户名：friend\n口令：{password}\n\n"
                 "请在浏览器中打开。服务需要分享者的电脑开机联网。\n"
                 "出生资料和聊天记录存储在分享者的电脑上，真实解读会调用模型服务。\n",
                 encoding="utf-8",
@@ -164,7 +164,7 @@ def run(port: int):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="知命 · 朋友临时体验入口")
+    parser = argparse.ArgumentParser(description="同德堂 · 朋友临时体验入口")
     parser.add_argument("--port", type=int, default=8766)
     parser.add_argument("--stop", action="store_true")
     args = parser.parse_args()

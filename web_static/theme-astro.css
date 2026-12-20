@@ -1,42 +1,27 @@
-/* 星盘 · 天文台：深夜星空，发丝线与精密刻度，等宽度数。 */
+/* 星盘 · 同德堂宣纸：纸上线描本命盘。 */
 :root {
-  color-scheme: dark;
-  --bg: #060a16;
-  --surface: #0b1124;
-  --surface-2: #0e1531;
-  --ink: #e6e9f2;
-  --muted: #9aa6c2;
-  --line: rgba(169, 193, 234, 0.16);
-  --line-strong: rgba(169, 193, 234, 0.4);
-  --accent: transparent;
-  --accent-hover: rgba(217, 197, 142, 0.12);
-  --accent-ink: #f1e6c2;
-  --accent-2: #d9c58e;
-  --ice: #a9c1ea;
-  --soft: #7fa6e0;
-  --hard: #de8c6c;
-  --focus: #f3e2ae;
+  color-scheme: light;
+  --bg: #f4efe4;
+  --surface: #fbf7ef;
+  --surface-2: #efe9dc;
+  --ink: #2c2416;
+  --muted: #5b5140;
+  --line: #d9cbb2;
+  --line-strong: #b8956a;
+  --accent: #8c2f2f;
+  --accent-hover: rgba(140, 47, 47, 0.08);
+  --accent-ink: #fbf7ef;
+  --accent-2: #8a6a3b;
+  --ice: #5b5140;
+  --soft: #3d5a73;
+  --hard: #8c2f2f;
+  --focus: #8c2f2f;
 }
 
 body {
   background-color: var(--bg);
-  background-image:
-    radial-gradient(1px 1px at 8% 6%, rgba(255, 255, 255, 0.75), transparent 70%),
-    radial-gradient(1px 1px at 22% 14%, rgba(255, 255, 255, 0.5), transparent 70%),
-    radial-gradient(1.5px 1.5px at 37% 4%, rgba(255, 244, 214, 0.8), transparent 70%),
-    radial-gradient(1px 1px at 51% 11%, rgba(255, 255, 255, 0.45), transparent 70%),
-    radial-gradient(1px 1px at 66% 3%, rgba(255, 255, 255, 0.6), transparent 70%),
-    radial-gradient(1.5px 1.5px at 79% 9%, rgba(214, 226, 255, 0.8), transparent 70%),
-    radial-gradient(1px 1px at 92% 15%, rgba(255, 255, 255, 0.5), transparent 70%),
-    radial-gradient(1px 1px at 14% 31%, rgba(255, 255, 255, 0.4), transparent 70%),
-    radial-gradient(1px 1px at 47% 26%, rgba(255, 255, 255, 0.35), transparent 70%),
-    radial-gradient(1.5px 1.5px at 88% 34%, rgba(255, 244, 214, 0.6), transparent 70%),
-    radial-gradient(1px 1px at 5% 52%, rgba(255, 255, 255, 0.4), transparent 70%),
-    radial-gradient(1px 1px at 61% 58%, rgba(255, 255, 255, 0.4), transparent 70%),
-    radial-gradient(1px 1px at 33% 71%, rgba(214, 226, 255, 0.45), transparent 70%),
-    radial-gradient(1px 1px at 74% 79%, rgba(255, 255, 255, 0.35), transparent 70%),
-    radial-gradient(1px 1px at 18% 92%, rgba(255, 255, 255, 0.35), transparent 70%);
-  font-weight: 300;
+  background-image: none;
+  font-weight: 400;
 }
 .zm-orbit {
   width: 36px;
@@ -76,7 +61,7 @@ body {
 .btn-ghost,
 .btn-tag {
   border-color: rgba(169, 193, 234, 0.32);
-  color: #c9d3ea;
+  color: #2c2416;
 }
 .btn-ghost:not(:disabled):hover,
 .btn-tag:not(:disabled):hover {
@@ -128,7 +113,7 @@ body {
   min-width: 0;
   position: relative;
   border: 1px solid var(--line);
-  background: rgba(7, 12, 28, 0.55);
+  background: rgba(251, 247, 239, 0.92);
   padding: 28px;
 }
 .plate-corner {
@@ -172,8 +157,8 @@ body {
   stroke: rgba(169, 193, 234, 0.32);
 }
 .nw-core {
-  fill: #070c1c;
-  stroke: rgba(169, 193, 234, 0.35);
+  fill: #fbf7ef;
+  stroke: #b8956a;
 }
 .nw-tick {
   stroke: rgba(169, 193, 234, 0.5);
@@ -182,7 +167,7 @@ body {
   stroke: rgba(169, 193, 234, 0.42);
 }
 .nw-sign {
-  fill: #c9d3ea;
+  fill: #2c2416;
   font: 12px var(--font-serif);
   text-anchor: middle;
 }
@@ -207,7 +192,7 @@ body {
   stroke: rgba(217, 197, 142, 0.75);
 }
 .nw-planet {
-  fill: #f1e6c2;
+  fill: #8c2f2f;
   font: 600 13px var(--font-serif);
   text-anchor: middle;
 }
@@ -333,7 +318,7 @@ body {
 .mono {
   font-family: var(--font-mono);
   font-size: 13px;
-  color: #c9d3ea;
+  color: #2c2416;
 }
 .table-empty {
   color: var(--muted);
@@ -375,7 +360,7 @@ body {
 }
 .glass {
   border: 1px solid rgba(169, 193, 234, 0.2);
-  background: rgba(11, 17, 36, 0.75);
+  background: rgba(251, 247, 239, 0.94);
   padding: 28px 30px;
 }
 .birth-fold.glass {
@@ -388,9 +373,9 @@ body {
   font-weight: 400;
 }
 .dialog-band {
-  --dialog-bg: rgba(11, 17, 36, 0.92);
+  --dialog-bg: #fbf7ef;
   --dialog-line: rgba(169, 193, 234, 0.32);
-  --dialog-head-bg: rgba(14, 21, 49, 0.9);
+  --dialog-head-bg: #8c2f2f;
   --dialog-shadow: 0 0 0 1px rgba(217, 197, 142, 0.08), 0 28px 70px rgba(0, 0, 0, 0.55);
   --seal-bg: transparent;
   --seal-ink: var(--accent-2);
@@ -401,7 +386,7 @@ body {
   --bubble-ai-line: rgba(169, 193, 234, 0.18);
   --bubble-user: rgba(127, 166, 224, 0.14);
   --bubble-user-line: rgba(127, 166, 224, 0.4);
-  --input-bg: #070c1c;
+  --input-bg: #fbf7ef;
   --input-r: 4px;
 }
 .dialog-seal .cast-star {
@@ -418,7 +403,7 @@ body {
   color: var(--ice);
 }
 .ask-fab {
-  --fab-bg: #0e1531;
+  --fab-bg: #fbf7ef;
   --fab-ink: var(--accent-2);
   --fab-line: rgba(217, 197, 142, 0.6);
 }
@@ -429,7 +414,7 @@ body {
 }
 .reading-summary {
   font-weight: 400;
-  color: #f1e6c2;
+  color: #2c2416;
 }
 .reading-tags span {
   color: var(--ice);

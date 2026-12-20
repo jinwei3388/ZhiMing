@@ -431,7 +431,7 @@ async def test_daily_birth_form_keeps_consultation_timezone(
 async def test_entrance_and_consultation_pages(browser):
     client, _, _ = browser
     entrance = await client.get("/")
-    assert entrance.status_code == 200 and "叩门问道" in entrance.text
+    assert entrance.status_code == 200 and "同德堂" in entrance.text and "入堂" in entrance.text
     assert entrance.headers["cache-control"] == "no-store"
     for slug in ("ask", "bazi", "astro", "tarot", "name", "dream", "daily"):
         page = await client.get(f"/{slug}")
@@ -441,7 +441,7 @@ async def test_entrance_and_consultation_pages(browser):
     await client.get("/api/session")
     returning = await client.get("/", follow_redirects=False)
     assert returning.status_code == 303 and returning.headers["location"] == "/ask"
-    assert "叩门问道" in (await client.get("/login")).text
+    assert "同德堂" in (await client.get("/login")).text
 
 
 async def test_new_systems_hint_the_method_and_keep_birth_private(browser):

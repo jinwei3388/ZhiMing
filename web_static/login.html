@@ -3,37 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f6f3ec" />
-    <meta name="description" content="知命 · 以历法为经，以星象为纬，陪你梳理当下。" />
-    <title>知命 · 叩门问道</title>
+    <meta name="theme-color" content="#f4efe4" />
+    <meta name="description" content="同德堂 · 金炜 · 经纬国学。以历法为经，陪你梳理当下。" />
+    <title>同德堂 · 入堂</title>
     <link rel="icon" href="/static/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="/static/base.css?v=20261127r2" />
     <link rel="stylesheet" href="/static/theme-login.css?v=20261127r2" />
+    <link rel="stylesheet" href="/static/tongdetang.css?v=20261220" />
     <script src="/static/login.js?v=20261127r2" defer></script>
   </head>
   <body data-page="login">
     <main class="gate">
-      <section class="atelier" aria-label="知命">
+      <section class="atelier" aria-label="同德堂">
         <div class="atelier-grid" aria-hidden="true"></div>
 
         <header class="gate-top">
-          <a class="brand" href="/login" aria-label="知命">
-            <span class="mark" aria-hidden="true">知<br />命</span>
-            <span class="brand-name"><b>知命</b><small>ZHIMING</small></span>
+          <a class="brand" href="/login" aria-label="同德堂">
+            <span class="mark" aria-hidden="true">同<br />德</span>
+            <span class="brand-name"><b>同德堂</b><small>金炜 · 经纬国学</small></span>
           </a>
           <span class="motto">观天时 · 明己心</span>
         </header>
 
         <div class="stage">
           <div class="editorial">
-            <span class="ed-tag">EAST &amp; WEST CELESTIAL ATLAS</span>
-            <h1>知命</h1>
+            <span class="ed-tag">命理咨询</span>
+            <h1>同德堂</h1>
             <span class="ed-rule" aria-hidden="true"></span>
-            <p class="ed-sub">以历法为经<br />以星象为纬</p>
-            <p class="ed-en">Four Pillars · Natal Chart<br />Tarot Arcana · Reflections</p>
+            <p class="ed-sub">八字 · 星盘 · 塔罗<br />姓名 · 解梦 · 运势</p>
+            <p class="ed-en">安静梳理当下，解读仅供参考</p>
             <div class="ed-legend" aria-hidden="true">
-              <span><i class="ind"></i>外环 · 黄道十二宫与月相</span>
-              <span><i></i>内环 · 十二地支与几何八卦</span>
+              <span><i class="ind"></i>排盘由程序计算</span>
+              <span><i></i>线下交流可联系微信 jwgx2016</span>
             </div>
           </div>
 
@@ -42,30 +43,30 @@
 
         <nav class="arts-bar" aria-label="六术直达（访客模式）">
           <a href="/bazi" title="以访客身份直达八字排盘">
-            <span class="idx">01</span><b>八字</b><small>Four Pillars</small>
+            <span class="idx">01</span><b>八字</b><small>四柱命盘</small>
           </a>
           <a href="/astro" title="以访客身份直达星盘绘制">
-            <span class="idx">02</span><b>星盘</b><small>Natal Chart</small>
+            <span class="idx">02</span><b>星盘</b><small>本命星图</small>
           </a>
           <a href="/tarot" title="以访客身份直达塔罗占卜">
-            <span class="idx">03</span><b>塔罗</b><small>Tarot</small>
+            <span class="idx">03</span><b>塔罗</b><small>借牌问心</small>
           </a>
           <a href="/name" title="以访客身份直达姓名五格">
-            <span class="idx">04</span><b>姓名</b><small>Onomancy</small>
+            <span class="idx">04</span><b>姓名</b><small>五格数理</small>
           </a>
           <a href="/dream" title="以访客身份直达解梦">
-            <span class="idx">05</span><b>解梦</b><small>Dreams</small>
+            <span class="idx">05</span><b>解梦</b><small>梦中意象</small>
           </a>
           <a href="/daily" title="以访客身份直达每日运势">
-            <span class="idx">06</span><b>运势</b><small>Daily</small>
+            <span class="idx">06</span><b>运势</b><small>每日流日</small>
           </a>
         </nav>
       </section>
 
       <section class="panel" aria-labelledby="panel-title">
         <div class="panel-inner">
-          <span class="kicker">NO. 01 · ENTRY</span>
-          <h2 id="panel-title">叩门问道</h2>
+          <span class="kicker">访客入口</span>
+          <h2 id="panel-title">入堂</h2>
           <p class="lead">生辰、命盘与每一次解读，都会为你妥善留存。</p>
 
           <div class="tabs" role="tablist" aria-label="入内方式">
@@ -134,7 +135,7 @@
               <p class="note">
                 已登录为 <b id="signed-name"></b>。生辰档案与解读记录会保存在账号中，换一台设备登录即可查看。
               </p>
-              <a class="btn btn-primary gate-enter" href="/ask">进入问道</a>
+              <a class="btn btn-primary gate-enter" href="/ask">进入咨询</a>
               <button class="btn btn-ghost gate-demo" id="sign-out" type="button">退出登录</button>
               <p class="gate-error" id="signed-error" role="alert" hidden></p>
               <p class="note small">登录另一个账号前，请先退出当前账号。</p>
@@ -204,7 +205,7 @@
           </div>
 
           <p class="foot">
-            命有万象，路在脚下 · 解读仅供参考与自我反思 · <a href="/privacy">隐私说明</a> · <a href="https://github.com/stanGSA/ZhiMing" target="_blank" rel="noopener noreferrer">开源源码 (AGPL-3.0)</a>
+            同德堂 · 金炜 · 经纬国学 · 解读仅供参考与自我反思 · 微信 jwgx2016 · <a href="/privacy">隐私说明</a> · 基于开源项目知命 · <a href="https://github.com/jinwei3388/ZhiMing" target="_blank" rel="noopener noreferrer">开源源码 (AGPL-3.0)</a>
           </p>
         </div>
       </section>

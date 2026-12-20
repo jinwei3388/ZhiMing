@@ -1,35 +1,35 @@
-/* 姓名 · 碑拓金石：拓片黑底、白字、米字格与朱文印章。 */
+/* 姓名 · 同德堂宣纸：米字格与绛红印章。 */
 :root {
-  color-scheme: dark;
-  --bg: #1b1b19;
-  --surface: #232320;
-  --surface-2: #2a2a26;
-  --ink: #ece8de;
-  --muted: #a6a196;
-  --line: rgba(236, 232, 222, 0.14);
-  --line-strong: rgba(236, 232, 222, 0.42);
-  --accent: #b8352a;
-  --accent-hover: #c9402f;
-  --accent-ink: #f3e9da;
-  --accent-2: #ece8de;
-  --seal: #b8352a;
-  --focus: #ece8de;
+  color-scheme: light;
+  --bg: #f4efe4;
+  --surface: #fbf7ef;
+  --surface-2: #efe9dc;
+  --ink: #2c2416;
+  --muted: #5b5140;
+  --line: #d9cbb2;
+  --line-strong: #b8956a;
+  --accent: #8c2f2f;
+  --accent-hover: #6f2424;
+  --accent-ink: #fbf7ef;
+  --accent-2: #8a6a3b;
+  --seal: #8c2f2f;
+  --focus: #8c2f2f;
   --body: var(--font-serif);
 }
 [data-element="木"] {
-  --el-text: #8fb98a;
+  --el-text: #4f6b45;
 }
 [data-element="火"] {
-  --el-text: #e07a62;
+  --el-text: #8c2f2f;
 }
 [data-element="土"] {
-  --el-text: #cfa65a;
+  --el-text: #8a6a3b;
 }
 [data-element="金"] {
-  --el-text: #dad3c1;
+  --el-text: #5b5140;
 }
 [data-element="水"] {
-  --el-text: #8aa7d4;
+  --el-text: #3d5a73;
 }
 
 .zm-mark {
@@ -66,8 +66,8 @@
     inset 0 0 0 5px rgba(243, 233, 218, 0.8);
 }
 .btn-tag {
-  border-color: rgba(236, 232, 222, 0.3);
-  color: #d6d1c5;
+  border-color: #d9cbb2;
+  color: #5b5140;
 }
 .seal {
   width: 84px;
@@ -107,7 +107,7 @@
 
 /* ---------- Hero ---------- */
 .stele-hero {
-  background-image: repeating-linear-gradient(90deg, rgba(236, 232, 222, 0.045) 0 1px, transparent 1px 72px);
+  background-image: repeating-linear-gradient(90deg, rgba(184, 149, 106, 0.12) 0 1px, transparent 1px 72px);
   border-bottom: 1px solid var(--line);
 }
 .stele-hero-inner {
@@ -155,7 +155,7 @@
 .mi-input {
   max-width: 100%;
   height: 84px;
-  border: 1px solid rgba(236, 232, 222, 0.45);
+  border: 1px solid #d9cbb2;
   background-color: transparent;
   color: var(--ink);
   font: 400 40px/1 var(--font-kai);
@@ -183,7 +183,7 @@
 .name-empty {
   min-height: 320px;
   padding: 40px;
-  border: 1px dashed rgba(236, 232, 222, 0.3);
+  border: 1px dashed #d9cbb2;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -197,11 +197,11 @@
   width: 132px;
   height: 132px;
   margin-bottom: 24px;
-  border: 1px solid rgba(236, 232, 222, 0.3);
+  border: 1px solid #d9cbb2;
   display: grid;
   place-items: center;
   font: 400 96px/1 var(--font-kai);
-  color: rgba(236, 232, 222, 0.22);
+  color: rgba(44, 36, 22, 0.28);
   background-image:
     linear-gradient(45deg, transparent calc(50% - 0.5px), rgba(184, 53, 42, 0.25) calc(50% - 0.5px), rgba(184, 53, 42, 0.25) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
     linear-gradient(-45deg, transparent calc(50% - 0.5px), rgba(184, 53, 42, 0.25) calc(50% - 0.5px), rgba(184, 53, 42, 0.25) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
@@ -211,8 +211,8 @@
 .steles {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  border-top: 1px solid rgba(236, 232, 222, 0.25);
-  border-bottom: 1px solid rgba(236, 232, 222, 0.25);
+  border-top: 1px solid #d9cbb2;
+  border-bottom: 1px solid #d9cbb2;
 }
 .stele {
   padding: 28px 18px;
@@ -231,7 +231,7 @@
   flex: none;
   width: 140px;
   height: 140px;
-  border: 1px solid rgba(236, 232, 222, 0.5);
+  border: 1px solid #b8956a;
   display: grid;
   place-items: center;
   font: 400 104px/1 var(--font-kai);
@@ -265,7 +265,7 @@
   gap: 14px;
 }
 .form-choice {
-  border: 1px dashed rgba(236, 232, 222, 0.35);
+  border: 1px dashed #d9cbb2;
   padding: 14px 18px;
   display: flex;
   gap: 8px 22px;
@@ -313,7 +313,7 @@
 }
 .wuge-cell {
   margin: 6px 0;
-  border: 1px solid rgba(236, 232, 222, 0.5);
+  border: 1px solid #b8956a;
   display: grid;
   place-items: center;
   position: relative;
@@ -385,7 +385,7 @@
 .wuge-total {
   margin-top: 18px;
   padding-top: 16px;
-  border-top: 1px solid rgba(236, 232, 222, 0.3);
+  border-top: 1px solid #d9cbb2;
   display: flex;
   justify-content: center;
   align-items: baseline;
@@ -446,21 +446,21 @@
   padding-bottom: 26px;
   font-size: 13px;
   letter-spacing: 0.2em;
-  color: #d6d1c5;
+  color: #5b5140;
 }
 .talent-link::after {
   content: "";
   width: 100%;
   height: 1px;
   margin-top: 4px;
-  background: rgba(236, 232, 222, 0.4);
+  background: #d9cbb2;
 }
 .sancai-rule,
 .sancai-note {
   margin-top: 18px;
   font-size: 14px;
   line-height: 1.9;
-  color: #d6d1c5;
+  color: #5b5140;
 }
 .sancai-note {
   font-size: 13px;
@@ -476,7 +476,7 @@
 .name-lower {
   margin: 48px 0 72px;
   --dialog-bg: var(--surface);
-  --dialog-line: rgba(236, 232, 222, 0.32);
+  --dialog-line: #d9cbb2;
   --dialog-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
   --dialog-foot-bg: var(--surface-2);
   --seal-bg: var(--seal);
@@ -485,7 +485,7 @@
   --bubble-ai: var(--surface-2);
   --bubble-user: rgba(184, 53, 42, 0.18);
   --bubble-user-line: rgba(184, 53, 42, 0.55);
-  --input-bg: #171715;
+  --input-bg: #fbf7ef;
 }
 .dialog-seal {
   box-shadow:

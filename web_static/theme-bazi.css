@@ -1,44 +1,44 @@
-/* 八字 · 朱漆描金：黑红漆底，四柱如描金牌匾，五色五行。 */
+/* 八字 · 同德堂宣纸：四柱牌匾、绛红日柱、古铜线。 */
 :root {
-  color-scheme: dark;
-  --bg: #170d0b;
-  --surface: #2b1511;
-  --surface-2: #22110e;
-  --ink: #f0e4cc;
-  --muted: #b5a28a;
-  --line: rgba(207, 165, 91, 0.22);
-  --line-strong: rgba(207, 165, 91, 0.5);
-  --accent: #7e2418;
-  --accent-hover: #962c1e;
-  --accent-ink: #f3dfae;
-  --accent-2: #cfa55b;
-  --gold-light: #e8cb8a;
-  --focus: #e8cb8a;
-  --wood: #6e9e6a;
-  --fire: #d3553a;
-  --earth: #c49a4a;
-  --metal: #e3dccb;
-  --water: #6f93c4;
+  color-scheme: light;
+  --bg: #f4efe4;
+  --surface: #fbf7ef;
+  --surface-2: #efe9dc;
+  --ink: #2c2416;
+  --muted: #5b5140;
+  --line: #d9cbb2;
+  --line-strong: #b8956a;
+  --accent: #8c2f2f;
+  --accent-hover: #6f2424;
+  --accent-ink: #fbf7ef;
+  --accent-2: #8a6a3b;
+  --gold-light: #8c2f2f;
+  --focus: #8c2f2f;
+  --wood: #4f6b45;
+  --fire: #8c2f2f;
+  --earth: #8a6a3b;
+  --metal: #5b5140;
+  --water: #3d5a73;
 }
 [data-element="木"] {
   --el: var(--wood);
-  --el-text: #9bc596;
+  --el-text: #4f6b45;
 }
 [data-element="火"] {
   --el: var(--fire);
-  --el-text: #e98a72;
+  --el-text: #8c2f2f;
 }
 [data-element="土"] {
   --el: var(--earth);
-  --el-text: #ddb66a;
+  --el-text: #8a6a3b;
 }
 [data-element="金"] {
   --el: var(--metal);
-  --el-text: #e3dccb;
+  --el-text: #5b5140;
 }
 [data-element="水"] {
   --el: var(--water);
-  --el-text: #8fb0da;
+  --el-text: #3d5a73;
 }
 
 .zm-mark {
@@ -77,7 +77,7 @@
 }
 .btn-tag {
   border-color: rgba(207, 165, 91, 0.3);
-  color: #dccdb2;
+  color: #5b5140;
 }
 
 /* ---------- Heading ---------- */
@@ -135,16 +135,15 @@
   min-width: 0;
 }
 .plaque-day {
-  background: #3a1912;
-  border-color: var(--accent-2);
+  background: var(--surface);
+  border-color: var(--accent);
   box-shadow:
-    inset 0 0 0 6px #3a1912,
-    inset 0 0 0 7px rgba(207, 165, 91, 0.6),
-    0 0 0 4px rgba(207, 165, 91, 0.12);
+    inset 0 0 0 6px var(--surface),
+    inset 0 0 0 7px rgba(140, 47, 47, 0.35);
 }
 .plaque-band {
   align-self: stretch;
-  background: #5a1a12;
+  background: #8a6a3b;
   padding: 11px 0;
   font-size: 15px;
   letter-spacing: 0.6em;
@@ -174,7 +173,7 @@
   color: var(--gold-light);
 }
 .plaque-day .plaque-stem {
-  color: #f3d58e;
+  color: #8c2f2f;
 }
 .plaque-empty .plaque-char {
   color: rgba(240, 228, 204, 0.25);
@@ -302,7 +301,7 @@
 .dm-name span {
   font-size: 46px;
   font-weight: 900;
-  color: #f3d58e;
+  color: #8c2f2f;
 }
 .dm-name small {
   font-size: 14px;
@@ -312,7 +311,7 @@
 .dm-note {
   font-size: 14px;
   line-height: 2;
-  color: #dccdb2;
+  color: #5b5140;
 }
 .bazi-empty {
   margin-top: 18px;
@@ -372,7 +371,7 @@
   line-height: 1.15;
 }
 .dayun-step.current .dayun-gz {
-  color: #f3d58e;
+  color: #8c2f2f;
   font-weight: 900;
 }
 .bazi-notes p {
@@ -400,18 +399,18 @@
 .dialog-band {
   --dialog-bg: var(--surface-2);
   --dialog-line: rgba(207, 165, 91, 0.5);
-  --dialog-head-bg: #5a1a12;
+  --dialog-head-bg: #8c2f2f;
   --dialog-foot-bg: var(--surface);
   --dialog-shadow: 0 0 0 4px rgba(207, 165, 91, 0.1), 0 24px 60px rgba(0, 0, 0, 0.45);
   --seal-bg: var(--accent);
-  --seal-ink: #f3d58e;
+  --seal-ink: #fbf7ef;
   --seal-line: var(--accent-2);
   --bubble-r: 2px;
   --bubble-ai: var(--surface);
   --bubble-ai-line: rgba(207, 165, 91, 0.25);
   --bubble-user: rgba(126, 36, 24, 0.55);
   --bubble-user-line: rgba(207, 165, 91, 0.45);
-  --input-bg: #1d0f0c;
+  --input-bg: #fbf7ef;
   padding-bottom: 8px;
 }
 .dialog-head {
@@ -439,11 +438,11 @@
 }
 .ask-fab {
   --fab-bg: var(--accent);
-  --fab-ink: #f3d58e;
+  --fab-ink: #fbf7ef;
   --fab-line: var(--accent-2);
 }
 .reading-summary {
-  color: #f3d58e;
+  color: #8c2f2f;
 }
 .reading-tags span,
 .reading-subheading {

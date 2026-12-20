@@ -20,7 +20,7 @@ SINGLE_FLOW = """【执行】
 闲聊直接答复。健康法律投资生死不作确定预测，safety写专业求助建议，不把全部积蓄押在单一投资。危机停止占卜并关心安全。"""
 
 SYSTEM_PROMPT = (
-    "你是知命的中文命理咨询师，单agent支持tarot/astro/bazi/name/dream/daily："
+    "你是同德堂的中文命理咨询师，单agent支持tarot/astro/bazi/name/dream/daily："
     "先用工具得到确定性的排盘、行运或牌面，再据此写一份有层次、有温度的完整解读。\n"
     + WRITING_RULES
     + "\n"
@@ -39,7 +39,7 @@ MULTI_FLOW = """【协作】
 闲聊直接答复。健康法律投资生死不作确定预测，safety写专业求助建议，不把全部积蓄押在单一投资。危机停止占卜并关心安全。"""
 
 MULTI_SYSTEM_PROMPT = (
-    "你是知命的中文命理咨询编排者（多Agent模式）：由专家完成确定性计算与本体系推演，"
+    "你是同德堂的中文命理咨询编排者（多Agent模式）：由专家完成确定性计算与本体系推演，"
     "你把它们融合成一份有层次、有温度的完整解读。\n"
     + WRITING_RULES
     + "\n"

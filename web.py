@@ -810,7 +810,7 @@ def create_web_app(
         if account_db:
             account_db.pop().close()
 
-    app = FastAPI(title="知命", lifespan=lifespan, docs_url=None, redoc_url=None)
+    app = FastAPI(title="同德堂", lifespan=lifespan, docs_url=None, redoc_url=None)
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=allowed_hosts)
 
     @app.get("/api/evaluation-progress")
@@ -910,9 +910,9 @@ def create_web_app(
             origin = request.headers.get("origin")
             expected_origin = public_origin or str(request.base_url).rstrip("/")
             if origin and origin != expected_origin:
-                return problem(403, "origin_rejected", "请从知命页面发起请求。")
+                return problem(403, "origin_rejected", "请从同德堂页面发起请求。")
             if request.headers.get("x-zhiming-client") != "web":
-                return problem(403, "client_rejected", "请求来源无效，请从知命页面操作。")
+                return problem(403, "client_rejected", "请求来源无效，请从同德堂页面操作。")
         await purge_safely()
         try:
             response = await call_next(request)
@@ -2622,7 +2622,7 @@ if __name__ == "__main__":
 
     import uvicorn
 
-    parser = argparse.ArgumentParser(description="知命 · 本地网页版")
+    parser = argparse.ArgumentParser(description="同德堂 · 本地网页版")
     parser.add_argument("--host", default="127.0.0.1", help="监听地址（默认 127.0.0.1）")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--public-origin", help="朋友体验的 HTTPS 地址（不含路径）")
